@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-logistics-command-center) | [README](https://github.com/simoouahbiGHALINOA/eco-logistics-command-center#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-logistics-command-center/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🚚 Logistics Command Center
+
+**About 📦:** ECO-SYS Logistics project focused on operational command-center 🎛️ work, maintained in a dedicated repository.
+
+📊 **Website:** [https://simoouahbighalinoa.github.io/eco-logistics-command-center/](https://simoouahbighalinoa.github.io/eco-logistics-command-center/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🫒
+
+🐳 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
